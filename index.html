@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team-Web Development Group</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar-->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">Team Collaboration</h1>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#members" class="nav-link">Team Members</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact Us</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to our team</h1>
+            <p class="hero-subtitle">A group of passionate learners,committed to creating excellent Web projects</p>
+            <button class="cta-button" id="exploreBtn">Explore the team</button>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>We are a study group composed of students,focusing on learning and practicing web development techniques.Through this project, we showcased our learning achievements in HTML, CSS, and JavaScript.</p>
+                    <p>Our goal is to create a collaborative profile website that showcases the information and interests of each team member.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/group.jpeg" alt="Group Photo" class="group-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Members Section -->
+    <section id="members" class="members">
+        <div class="container">
+            <h2 class="section-title">Team Members</h2>
+            <div class="members-grid">
+                <!-- Member 1 -->
+                <div class="member-card">
+                    <div class="member-image">
+                        <img src="images/Li Yuhan.jpeg" alt="member2">
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Li Yuhan</h3>
+                        <p class="member-role">Group Leader</p>
+                        <p class="member-bio">A patient and learning capable member. Email:s255389@hsu.edu.hk</p>
+                        <div class="member-interests">
+                            <span class="interest-tag">Dance</span>
+                            <span class="interest-tag">Play badminton</span>
+                            <span class="interest-tag">Do crafts</span>
+                        </div>
+                        <button class="member-btn" data-member="member1">Learn More</button>
+                    </div>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="member-card">
+                    <div class="member-image">
+                        <img src="images/Luo Huijun.jpeg" alt="member2">
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Luo Huijun</h3>
+                        <p class="member-role">Group Member</p>
+                        <p class="member-bio">A passionate and cooperative team member. Email:s255392@hsu.edu.hk</p>
+                        <div class="member-interests">
+                            <span class="interest-tag">Listen to music</span>
+                            <span class="interest-tag">See a film</span>
+                            <span class="interest-tag">Play games</span>
+                        </div>
+                        <button class="member-btn" data-member="member2">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="Name">name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Email">email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Message">message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Team information</h3>
+                    <p>We are a team of first-year university students dedicated to learning and practicing web technologies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Team Collaboration Project.All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Member Details Modal -->
+    <div id="memberModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody">
+                <!-- The dynamic content will be populated via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
